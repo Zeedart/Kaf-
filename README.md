@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kafé
+
+A modern, single-page landing site for a specialty coffee shop — built as a client-ready demo showcasing responsive design, smooth animations, and conversion-focused layout for local food & beverage businesses.
+
+**Live site:** [kaf-three.vercel.app](https://kaf-three.vercel.app)
+
+## About
+
+Kafé is a fictional café brand used to demonstrate what a polished, modern web presence looks like for a small business — the kind of site a local coffee shop, restaurant, or café could use to attract customers, showcase their menu, and take reservations online.
+
+## Features
+
+- **Hero section** with full-bleed imagery and a clear call to action
+- **About section** communicating brand story and values
+- **Menu showcase** with categorized items, descriptions, and pricing
+- **Photo gallery** highlighting the space and product
+- **Contact & reservations** section with hours, location, and a message form
+- **Fully responsive** across mobile, tablet, and desktop
+- **Light, editorial-style typography and layout** for a premium feel
+
+## Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Framework | Next.js |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| Fonts | next/font (Geist) |
+| Deployment | Vercel |
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+git clone https://github.com/Zeedart/Kaf-.git
+cd Kaf-
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view it locally.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Why This Project
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Kafé was built as a portfolio piece to demonstrate front-end design and development skill for prospective clients — specifically small businesses like cafés, restaurants, and local shops that need a professional, modern web presence but don't have one yet. It's meant to be a concrete, working example of what a finished site could look like, rather than just a description of services offered.
