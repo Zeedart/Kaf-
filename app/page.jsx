@@ -57,6 +57,7 @@ export default function CafeLandingV2() {
   };
 
   const isVisible = (id) => visibleSections.has(id);
+  const year = new Date().getFullYear();
 
   return (
     <div style={{ fontFamily: "'DM Sans', sans-serif", background: "#F5F0E8", color: "#2C1810", overflowX: "hidden" }}>
@@ -290,7 +291,7 @@ export default function CafeLandingV2() {
       {/* FOOTER */}
       <footer>
         <div className="footer-logo">Kaf<span>é</span></div>
-        <p className="footer-copy">© 2025 Kafé. All rights reserved.</p>
+        <p className="footer-copy">© {year} Kafé. All rights reserved.</p>
         <div className="footer-links">
           {["Instagram", "Facebook", "Privacy Policy"].map(l => <a key={l}>{l}</a>)}
         </div>
